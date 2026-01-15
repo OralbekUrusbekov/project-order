@@ -45,7 +45,8 @@ export function CosmicWaterBackground() {
         y: Math.random() * canvas.height,
         radius: Math.random() * 1.5,
         opacity: Math.random() * 0.7 + 0.3,
-        twinkleSpeed: Math.random() * 0.02 + 0.005,
+        twinkleSpeed: Math.random() * 0.05 + 0.02
+
       })
     }
 
@@ -58,7 +59,7 @@ export function CosmicWaterBackground() {
         length: Math.random() * 200 + 100,
         width: Math.random() * 3 + 1,
         opacity: Math.random() * 0.3 + 0.1,
-        speed: Math.random() * 0.5 + 0.2,
+        speed: Math.random() * 1.2 + 0.8
       })
     }
 
@@ -74,7 +75,7 @@ export function CosmicWaterBackground() {
       ctx.fillStyle = gradient
       ctx.fillRect(0, 0, canvas.width, canvas.height)
 
-      animationTime += 0.01
+      animationTime += 0.08
 
       // Draw water flows (flowing lines with blue glow)
       waterFlows.forEach((flow) => {

@@ -22,7 +22,7 @@ const translations = {
       "Обнаружение и извлечение скрытых подземных каналов под пустыней Мойынкум с помощью технологии Arduino Uno",
     discover: "Раскрыть миссию",
     challenge: "ВОДНЫЙ КРИЗИС ЦЕНТРАЛЬНОЙ АЗИИ",
-    stats: "За 15 лет пострадали миллионы людей",
+    stats: "Пострадали миллионы людей",
   },
   en: {
     title: "AQUATERA",
@@ -31,7 +31,7 @@ const translations = {
       "Discover and extract hidden underground water channels beneath the Moyinqum desert using Arduino Uno technology",
     discover: "Discover Mission",
     challenge: "CENTRAL ASIA'S WATER CRISIS",
-    stats: "15 years - millions affected",
+    stats: "Millions affected",
   },
 }
 

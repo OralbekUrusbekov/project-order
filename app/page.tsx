@@ -13,16 +13,24 @@ import { WaterScarcityMaps } from "@/components/water-scarcity-maps"
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <AquateraHeader />
-      <AquateraHero />
-      <DrillingAnimation />
-      <WaterScarcityMaps />
 
-      <section id="features">
-        <Features />
+      <AquateraHeader />
+
+      <section id="home">
+        <AquateraHero />
       </section>
 
-    
+      <section id="drilling">
+        <DrillingAnimation />
+      </section>
+
+      <section id="detection">
+        <WaterScarcityMaps />
+      </section>
+
+      <section id="mission">
+        <Features />
+      </section>
 
       <section id="simulator">
         <SatelliteSimulator />
@@ -31,7 +39,6 @@ export default function Home() {
       <section id="dashboard">
         <RoverDashboard />
       </section>
-
 
       <TechnicalSpecs />
       <Footer />
